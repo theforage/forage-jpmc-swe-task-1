@@ -22,6 +22,8 @@ import json
 import random
 import urllib.request
 
+import utils.transport
+import utils.session
 # Server API URLs
 QUERY = "http://localhost:8080/query?id={}"
 
